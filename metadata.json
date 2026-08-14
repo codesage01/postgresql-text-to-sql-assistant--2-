@@ -1,0 +1,6 @@
+{
+  "name": "PostgreSQL Text-to-SQL Assistant",
+  "description": "AI-powered Text-to-SQL converter with clarification engine, PostgreSQL schema analyzer, conversational insights, and query result dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

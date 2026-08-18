@@ -5,7 +5,7 @@ import { GoogleGenAI, Type } from '@google/genai';
 import { MOCK_DATABASES } from './src/data/mockDatabases.js';
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 app.use(express.json({ limit: '10mb' }));
 
